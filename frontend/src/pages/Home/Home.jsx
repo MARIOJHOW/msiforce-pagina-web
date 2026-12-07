@@ -51,7 +51,7 @@ const PEDIDOS = [
 const PASSOS = [
   { n: '1', titulo: 'Você chama no WhatsApp', texto: 'Conte o que precisa e o seu bairro. Uma foto ajuda.' },
   { n: '2', titulo: 'O especialista responde', texto: 'Ele passa o valor e combina com você o melhor dia e horário.' },
-  { n: '3', titulo: 'A gente faz o serviço', texto: 'Técnico certificado, com garantia no serviço.' },
+  { n: '3', titulo: 'A gente faz o serviço', texto: 'Técnico certificado, com 90 dias de garantia na mão de obra.' },
 ];
 
 const PERGUNTAS = [
@@ -66,6 +66,10 @@ const PERGUNTAS = [
   {
     q: 'Preciso comprar a fechadura com vocês?',
     a: `Não. Se você já tem a fechadura, paga só a instalação, a partir de R$ ${PRECO_MINIMO}, e mantém a garantia do fabricante.`,
+  },
+  {
+    q: 'Tem garantia? Emitem nota fiscal?',
+    a: 'Sim aos dois. A mão de obra tem garantia de 90 dias e os equipamentos seguem a garantia de cada fabricante. Emitimos nota fiscal do serviço.',
   },
   {
     q: 'Onde vocês atendem?',

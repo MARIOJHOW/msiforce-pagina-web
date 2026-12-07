@@ -36,7 +36,7 @@ export const FAQS = [
   },
   {
     q: 'Qual a garantia dos serviços instalados?',
-    a: 'Todos os serviços têm garantia mínima de 12 meses com laudo técnico. Clientes com contrato de manutenção têm suporte prioritário durante toda a vigência.',
+    a: 'A mão de obra dos serviços executados tem garantia de 90 dias. Os equipamentos seguem a garantia de cada fabricante, que varia conforme o produto. Clientes com contrato de manutenção têm suporte prioritário durante toda a vigência.',
   },
   {
     q: 'Como é o suporte técnico após a instalação?',
