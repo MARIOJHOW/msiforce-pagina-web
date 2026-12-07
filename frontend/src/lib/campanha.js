@@ -60,3 +60,52 @@ export function refAtual() {
     return null;
   }
 }
+
+// ═══════════════════════════════════════════════════
+// Código do clique no anúncio (gclid) — conversão offline do Google Ads
+// ═══════════════════════════════════════════════════
+//
+// O Google Ads anexa `gclid` (ou `gbraid`/`wbraid` no iOS) à URL de todo clique de anúncio.
+// `linkWhatsApp()` leva o valor na mensagem como "(gclid: <valor>)"; o bot extrai, grava em
+// `leads.gclid` e o CRM devolve ao Google só as conversas que de fato chegaram — ver
+// extrairGclid() em services/texto.js no repo do bot. Mudar o formato aqui exige mudar lá.
+//
+// O valor DIFERENCIA maiúsculas: não passe por `limpar()` nem por toLowerCase.
+
+const CHAVE_CLIQUE = 'msi_clique';
+const REGEX_CLIQUE = /^[A-Za-z0-9_-]{20,200}$/;
+const TIPOS_CLIQUE = ['gclid', 'gbraid', 'wbraid']; // ordem = prioridade
+
+/** { valor, tipo } do clique na URL, ou null. Rejeita qualquer valor fora do padrão. */
+export function montarClique(params) {
+  for (const tipo of TIPOS_CLIQUE) {
+    const valor = params.get(tipo);
+    if (valor && REGEX_CLIQUE.test(valor)) return { valor, tipo };
+  }
+  return null;
+}
+
+/** Guarda o clique da URL atual na sessão: a URL perde o parâmetro na troca de rota do SPA. */
+export function capturarClique() {
+  if (typeof window === 'undefined') return;
+  const clique = montarClique(new URLSearchParams(window.location.search));
+  if (!clique) return;
+  try {
+    window.sessionStorage.setItem(CHAVE_CLIQUE, JSON.stringify(clique));
+  } catch {
+    // aba anônima/privacidade restrita: perde só a atribuição das rotas seguintes
+  }
+}
+
+/** Clique desta sessão ({ valor, tipo }) ou null. A URL vem ANTES do sessionStorage (ver refAtual). */
+export function cliqueAtual() {
+  if (typeof window === 'undefined') return null;
+  const daUrl = montarClique(new URLSearchParams(window.location.search));
+  if (daUrl) return daUrl;
+  try {
+    const salvo = JSON.parse(window.sessionStorage.getItem(CHAVE_CLIQUE) || 'null');
+    return salvo && REGEX_CLIQUE.test(salvo.valor) && TIPOS_CLIQUE.includes(salvo.tipo) ? salvo : null;
+  } catch {
+    return null;
+  }
+}

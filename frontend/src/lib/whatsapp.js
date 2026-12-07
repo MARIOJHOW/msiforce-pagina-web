@@ -1,5 +1,5 @@
 import { registrarConversaoWhatsApp, veioDeAds } from './ads';
-import { refAtual } from './campanha';
+import { refAtual, cliqueAtual } from './campanha';
 import { trackCTA } from '../hooks/useAnalytics';
 
 // Número único do WhatsApp do bot. Mudou? Muda só aqui.
@@ -26,6 +26,11 @@ export function linkWhatsApp(mensagem) {
   const ref = refAtual();
   if (ref) {
     texto += ` (ref: ${ref})`;
+  }
+  // Código do clique no anúncio (gclid/gbraid/wbraid): vai por último, é o trecho mais longo.
+  const clique = cliqueAtual();
+  if (clique) {
+    texto += ` (${clique.tipo}: ${clique.valor})`;
   }
   return `https://wa.me/${NUMERO_WHATSAPP}?text=${encodeURIComponent(texto)}`;
 }
