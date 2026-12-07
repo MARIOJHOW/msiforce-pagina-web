@@ -10,6 +10,7 @@ import ScriptRunner from './components/ScriptRunner';
 
 // Pages
 import Home from './pages/Home/Home';
+import HomeEmpresas from './pages/Home/HomeEmpresas';
 import Automacao from './pages/Automacao/Automacao';
 import V2 from './pages/V2/V2';
 import Blog from './pages/Blog/Blog';
@@ -55,6 +56,7 @@ function App() {
       <Routes>
         <Route element={<V1Layout />}>
           <Route path="/" element={<Home />} />
+          <Route path="/empresas" element={<HomeEmpresas />} />
           <Route path="/automacao" element={<Automacao />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/faq" element={<Faq />} />

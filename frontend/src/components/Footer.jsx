@@ -43,7 +43,7 @@ const Footer = () => {
             <li><Link to="/servicos/acesso">Controle de Acesso</Link></li>
             <li><Link to="/servicos/redes-ti">Redes Estruturadas</Link></li>
             <li><Link to="/servicos/redes-ti">Infraestrutura de TI</Link></li>
-            <li><a href="/#servicos">Manutenção Preventiva & Corretiva</a></li>
+            <li><Link to="/empresas">Manutenção Preventiva & Corretiva</Link></li>
           </ul>
         </div>
 

@@ -6,7 +6,6 @@ import './Navbar.css';
 
 const Navbar = () => {
   const location = useLocation();
-  const isHome = location.pathname === '/';
   const WA_MENSAGEM = msgGeralDaRota(location.pathname);
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -38,17 +37,10 @@ const Navbar = () => {
         </Link>
 
         <ul className="msi-nav-links">
-          <li>
-            {isHome ? <a href="#sobre">Sobre</a> : <Link to="/#sobre">Sobre</Link>}
-          </li>
-          <li>
-            {isHome ? <a href="#servicos">Serviços</a> : <Link to="/#servicos">Serviços</Link>}
-          </li>
-          <li><Link to="/automacao">Automação</Link></li>
-          <li><Link to="/instalacao-fechadura-digital">Fechadura Digital</Link></li>
-          <li>
-            {isHome ? <a href="#contato">Contato</a> : <Link to="/#contato">Contato</Link>}
-          </li>
+          <li><Link to="/instalacao-fechadura-digital">Fechadura digital</Link></li>
+          <li><Link to="/reparos-eletricos">Eletricista 24h</Link></li>
+          <li><Link to="/quanto-custa-fechadura-digital">Quanto custa</Link></li>
+          <li><Link to="/empresas">Para empresas</Link></li>
           <li>
             <a
               href={linkWhatsApp(WA_MENSAGEM)}
@@ -57,7 +49,7 @@ const Navbar = () => {
               rel="noopener noreferrer"
               onClick={() => registrarCliqueWhatsApp('navbar_orcamento')}
             >
-              Orçamento
+              Chamar no WhatsApp
             </a>
           </li>
         </ul>
@@ -76,23 +68,10 @@ const Navbar = () => {
 
       <div className={`msi-drawer${menuOpen ? ' msi-drawer--open' : ''}`} aria-hidden={!menuOpen}>
         <ul className="msi-drawer-links">
-          <li>
-            {isHome
-              ? <a href="#sobre" onClick={() => setMenuOpen(false)}>Sobre</a>
-              : <Link to="/#sobre" onClick={() => setMenuOpen(false)}>Sobre</Link>}
-          </li>
-          <li>
-            {isHome
-              ? <a href="#servicos" onClick={() => setMenuOpen(false)}>Serviços</a>
-              : <Link to="/#servicos" onClick={() => setMenuOpen(false)}>Serviços</Link>}
-          </li>
-          <li><Link to="/automacao" onClick={() => setMenuOpen(false)}>Automação</Link></li>
-          <li><Link to="/instalacao-fechadura-digital" onClick={() => setMenuOpen(false)}>Fechadura Digital</Link></li>
-          <li>
-            {isHome
-              ? <a href="#contato" onClick={() => setMenuOpen(false)}>Contato</a>
-              : <Link to="/#contato" onClick={() => setMenuOpen(false)}>Contato</Link>}
-          </li>
+          <li><Link to="/instalacao-fechadura-digital" onClick={() => setMenuOpen(false)}>Fechadura digital</Link></li>
+          <li><Link to="/reparos-eletricos" onClick={() => setMenuOpen(false)}>Eletricista 24h</Link></li>
+          <li><Link to="/quanto-custa-fechadura-digital" onClick={() => setMenuOpen(false)}>Quanto custa</Link></li>
+          <li><Link to="/empresas" onClick={() => setMenuOpen(false)}>Para empresas</Link></li>
           <li>
             <a
               href={linkWhatsApp(WA_MENSAGEM)}
@@ -104,7 +83,7 @@ const Navbar = () => {
                 registrarCliqueWhatsApp('navbar_mobile_orcamento');
               }}
             >
-              Solicitar Orçamento
+              Chamar no WhatsApp
             </a>
           </li>
         </ul>

@@ -49,7 +49,7 @@ const PAGINAS = [
 
 // Rotas cujos CTAs próprios são institucionais e não têm funil no bot: cair no
 // menu principal é o comportamento correto, então não contam como falha.
-const SEM_FUNIL_PROPRIO = new Set(['/', '/blog', '/faq', '/reparos-eletricos', '/servicos/eletrica', '/servicos/cftv', '/servicos/redes-ti']);
+const SEM_FUNIL_PROPRIO = new Set(['/', '/empresas', '/blog', '/faq', '/reparos-eletricos', '/servicos/eletrica', '/servicos/cftv', '/servicos/redes-ti']);
 const NUMERO_ESPERADO = '5511910773865';
 
 const browser = await chromium.launch();

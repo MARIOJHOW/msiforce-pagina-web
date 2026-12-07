@@ -29,8 +29,8 @@ export const MSG_FECHADURA_AUTOMACAO = 'Olá! Quero uma fechadura digital inteli
 // Abre o funil de abertura emergencial do bot (services/abertura-emergencial.js, gatilho 'abertura emergencial').
 export const MSG_ABERTURA_EMERGENCIAL = 'Preciso de abertura emergencial da minha fechadura digital';
 
-// Landing /reparos-eletricos (Google Ads). O bot ainda NÃO tem funil próprio: a frase cai no menu
-// geral. Para criar o funil, adicionar o gatilho em whatsapp-bot-eletrica/services/gatilhos-site.js.
+// Landing /reparos-eletricos (Google Ads). O bot abre a entrada de reparo (menus.js → MSG_REPARO_ELETRICO)
+// por esta frase: gatilho em whatsapp-bot-eletrica/services/gatilhos-site.js (ehPedidoReparoEletrico).
 export const MSG_REPAROS_ELETRICOS = 'Olá, vim pelo site da MSIFORCE e preciso de um eletricista para um reparo.';
 
 export const MSG_ACESSO_CORPORATIVO = 'Olá! Preciso de controle de acesso para minha empresa ou condomínio.';

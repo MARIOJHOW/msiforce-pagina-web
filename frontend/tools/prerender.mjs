@@ -52,6 +52,7 @@ const ROTAS = [
   '/fechadura-airbnb',
   '/abertura-emergencial-fechadura-digital',
   '/reparos-eletricos',
+  '/empresas',
   // Derivado de SERVICOS_DATA, nao escrito a mao: slug novo no data ja entra no
   // build sozinho (falta so o sitemap.xml, que e manual). Ate 17/09/2026 essas
   // 4 rotas caiam no fallback e herdavam o canonical da home, entao o Search

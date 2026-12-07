@@ -1,0 +1,63 @@
+/* Home para o morador: fundo claro, letra grande, um botão por pedido.
+   Tudo escopado em .hs para não vazar para as outras páginas. */
+.hs {
+  background: #f6f2e9;
+  color: #1a1a1a;
+  font-size: 1.15rem;
+  line-height: 1.65;
+  /* O navbar é fixo: dá o respiro para o título não ficar embaixo dele */
+  padding-top: 5.5rem;
+}
+.hs-wrap { max-width: 1040px; margin: 0 auto; padding: 0 1.25rem; }
+.hs-wrap--estreito { max-width: 760px; }
+
+.hs-hero { padding: 2.5rem 0 3rem; background: #fff; border-bottom: 4px solid var(--brand, #c5a059); }
+.hs-h1 { font-size: clamp(2rem, 6.5vw, 3.25rem); line-height: 1.15; color: #111; margin-bottom: 1rem; font-weight: 800; }
+.hs-lead { font-size: 1.3rem; color: #222; margin-bottom: 1.5rem; max-width: 36rem; }
+.hs-h2 { font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.2; color: #111; margin-bottom: 1.5rem; font-weight: 800; }
+.hs-h3 { font-size: 1.4rem; line-height: 1.25; color: #111; margin-bottom: .5rem; font-weight: 700; }
+.hs-texto { font-size: 1.15rem; color: #2a2a2a; margin-bottom: 1rem; }
+
+.hs-acoes { display: flex; flex-wrap: wrap; gap: .85rem; margin-bottom: 1.75rem; }
+.hs-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 3.5rem; padding: .85rem 1.6rem; border-radius: .75rem;
+  font-size: 1.2rem; font-weight: 700; text-decoration: none; text-align: center;
+  border: 2px solid transparent;
+}
+.hs-btn--zap { background: #0f7a35; color: #fff; }
+.hs-btn--zap:hover, .hs-btn--zap:focus-visible { background: #0b6228; }
+.hs-btn--tel { background: #fff; color: #111; border-color: #111; }
+.hs-btn--tel:hover, .hs-btn--tel:focus-visible { background: #111; color: #fff; }
+.hs-btn--grande { font-size: 1.35rem; min-height: 4rem; padding: 1rem 2.2rem; }
+.hs a:focus-visible, .hs summary:focus-visible { outline: 3px solid #1a5fd0; outline-offset: 3px; }
+
+.hs-secao { padding: 3rem 0; }
+.hs-secao--clara { background: #fff; }
+.hs-cards { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.hs-card { background: #fff; border: 2px solid #d9d2c0; border-radius: 1rem; padding: 1.5rem; display: flex; flex-direction: column; }
+.hs-card .hs-btn { width: 100%; margin-top: auto; }
+.hs-card-icone { font-size: 2.5rem; line-height: 1; margin-bottom: .5rem; }
+.hs-link { display: inline-block; margin-top: 1rem; color: #0b3d91; font-weight: 700; font-size: 1.1rem; text-decoration: underline; }
+
+.hs-passos { list-style: none; display: grid; gap: 1.25rem; padding: 0; }
+.hs-passo { display: flex; gap: 1rem; align-items: flex-start; }
+.hs-passo-n {
+  flex: none; width: 3rem; height: 3rem; border-radius: 50%; background: #111; color: #fff;
+  display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: 800;
+}
+
+.hs-duvida { background: #fff; border: 2px solid #d9d2c0; border-radius: .75rem; margin-bottom: .85rem; padding: 0 1.25rem; }
+.hs-duvida summary { cursor: pointer; font-size: 1.25rem; font-weight: 700; padding: 1.1rem 0; color: #111; }
+.hs-duvida[open] summary { border-bottom: 1px solid #e5dfcf; margin-bottom: 1rem; }
+
+.hs-final { background: #111; color: #fff; padding: 3.5rem 0; text-align: center; }
+.hs-final .hs-h2, .hs-final .hs-lead { color: #fff; margin-left: auto; margin-right: auto; }
+.hs-empresas { margin-top: 1.75rem; font-size: 1.1rem; color: #e8e8e8; }
+.hs-empresas a { color: #ffd98a; font-weight: 700; text-decoration: underline; }
+
+@media (min-width: 720px) { .hs { font-size: 1.2rem; } }
+
+/* O selo do Google nasceu para fundo escuro: sobre o fundo claro desta home precisa de texto escuro e maior */
+.hs .selo-google { color: #1a1a1a; }
+.hs .selo-texto, .hs .selo-texto span, .hs .selo-texto strong { color: #1a1a1a; font-size: 1.05rem; }

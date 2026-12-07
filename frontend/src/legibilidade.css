@@ -1,0 +1,15 @@
+/* Camada de legibilidade — vale para o site inteiro, carregada depois do index.css.
+   Foco: leitura confortável para quem tem a vista cansada. Não troca a identidade,
+   só amplia o texto e reforça o contraste.
+   Medida antes (celular, home antiga): 74% dos textos abaixo de 16px, 34% abaixo de 13px. */
+html { font-size: 112.5%; }              /* 18px: todo rem do site cresce 12,5% */
+body { line-height: 1.65; }
+:root {
+  --gray: #d4d4d4;                        /* antes #aaa: texto secundário sobre fundo escuro */
+  --gray2: #b3b3b3;                       /* antes #666: quase invisível sobre preto */
+}
+p, li, dd, label { max-width: 75ch; }
+a, button, summary { min-height: 1.5rem; }
+@media (max-width: 480px) {
+  html { font-size: 118.75%; }            /* 19px no celular */
+}
