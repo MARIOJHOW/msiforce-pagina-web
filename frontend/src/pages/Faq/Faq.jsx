@@ -42,8 +42,7 @@ export default function Faq() {
   useSEO({
     title: 'Perguntas frequentes',
     description:
-      'ART, garantia, contratos de manutenção, atendimento a múltiplas filiais e prazo de orçamento: as dúvidas que gestores fazem antes de contratar infraestrutura elétrica, automação, segurança e TI.',
-    canonical: 'https://msiforce.com.br/faq',
+      'Quanto custa, atendimento 24 horas, garantia de 90 dias, nota fiscal e área atendida (zona leste de SP e Guarulhos). Dúvidas de moradores e de empresas sobre fechadura digital, elétrica, CFTV e redes.',    canonical: 'https://msiforce.com.br/faq',
   });
 
   useJsonLd([{ key: 'faq', schema: SCHEMA }]);
@@ -54,11 +53,11 @@ export default function Faq() {
         <motion.div initial="hidden" animate="visible" variants={stagger}>
           <motion.p variants={fadeUp} className="faqp-eyebrow">Dúvidas frequentes</motion.p>
           <motion.h1 variants={fadeUp} className="faqp-titulo">
-            Perguntas que <span>gestores fazem.</span>
+            Perguntas <span>frequentes.</span>
           </motion.h1>
           <motion.p variants={fadeUp} className="faqp-sub">
-            ART, garantia, contrato de manutenção e atendimento a filiais. Se a sua
-            dúvida não estiver aqui, é só chamar no WhatsApp.
+            Preço, horário, garantia e nota fiscal, e mais abaixo as dúvidas de empresas
+            e condomínios. Se a sua dúvida não estiver aqui, é só chamar no WhatsApp.
           </motion.p>
         </motion.div>
       </section>

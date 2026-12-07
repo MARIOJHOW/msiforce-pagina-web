@@ -19,6 +19,18 @@ export const FAQS = [
     a: 'Sim. Além de fechadura digital, fazemos instalação e manutenção elétrica, quadros de distribuição, câmeras (CFTV), redes e automação para residências, condomínios e empresas da zona leste e de Guarulhos. Elétrica e fechadura digital: atendimento 24 horas, todos os dias, pelo WhatsApp.',
   },
   {
+    q: 'Quanto custa instalar uma fechadura digital?',
+    a: `A mão de obra começa em R$ ${PRECO_MINIMO}. O valor final depende do tipo de porta e do modelo. Se você mandar uma foto da porta pelo WhatsApp, passamos o valor antes da visita. Se já tem a fechadura, paga só a instalação e mantém a garantia do fabricante.`,
+  },
+  {
+    q: 'Vocês atendem à noite e no fim de semana?',
+    a: 'Fechadura digital (inclusive abertura emergencial) e serviços elétricos, sim: 24 horas, todos os dias. Os demais serviços, das 7h às 21h.',
+  },
+  {
+    q: 'Vocês emitem nota fiscal?',
+    a: 'Sim, emitimos nota fiscal do serviço.',
+  },
+  {
     q: 'Vocês atendem contratos recorrentes de manutenção?',
     a: 'Sim. Oferecemos contratos mensais e anuais com SLA definido, visitas preventivas programadas e relatórios técnicos. Ideal para empresas que precisam de operação contínua sem imprevistos.',
   },
