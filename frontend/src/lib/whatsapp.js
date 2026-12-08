@@ -1,5 +1,5 @@
 import { registrarConversaoWhatsApp, veioDeAds } from './ads';
-import { refAtual, cliqueAtual } from './campanha';
+import { refAtual, cliqueAtual, codigoCliqueAtual } from './campanha';
 import { trackCTA } from '../hooks/useAnalytics';
 
 // Número único do WhatsApp do bot. Mudou? Muda só aqui.
@@ -19,6 +19,13 @@ const SUFIXO_ORIGEM_ADS = ' (vim pelo anúncio no Google)';
  */
 export function linkWhatsApp(mensagem) {
   let texto = mensagem || MENSAGEM_PADRAO;
+  // Clique de anúncio com código curto registrado na API: a mensagem leva só "#K7Q2XA".
+  // O bot descobre origem (Ads), campanha e gclid por ele — ver codigoCliqueAtual().
+  const codigo = codigoCliqueAtual();
+  if (codigo) {
+    texto += ` #${codigo}`;
+    return `https://wa.me/${NUMERO_WHATSAPP}?text=${encodeURIComponent(texto)}`;
+  }
   if (veioDeAds()) {
     texto += SUFIXO_ORIGEM_ADS;
   }
@@ -27,7 +34,8 @@ export function linkWhatsApp(mensagem) {
   if (ref) {
     texto += ` (ref: ${ref})`;
   }
-  // Código do clique no anúncio (gclid/gbraid/wbraid): vai por último, é o trecho mais longo.
+  // Formato antigo, sem código curto (registro falhou ou navegador sem crypto):
+  // o código do clique (gclid/gbraid/wbraid) vai por último, é o trecho mais longo.
   const clique = cliqueAtual();
   if (clique) {
     texto += ` (${clique.tipo}: ${clique.valor})`;

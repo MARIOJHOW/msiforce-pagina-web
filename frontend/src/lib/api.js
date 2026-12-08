@@ -2,7 +2,7 @@
 // localStorage — sessão persiste entre abas e recarregamentos, até logout ou o JWT
 // expirar (8h, ver AuthController.js do bot). Para testar contra um bot local, crie
 // um `.env.local` com `VITE_API_BASE=http://localhost:8080`.
-const API_BASE = import.meta.env.VITE_API_BASE || 'https://api.msiforce.com.br';
+export const API_BASE = import.meta.env.VITE_API_BASE || 'https://api.msiforce.com.br';
 const CHAVE_TOKEN = 'msi_admin_token';
 
 export function getToken() {

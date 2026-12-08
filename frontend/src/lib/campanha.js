@@ -1,3 +1,5 @@
+import { API_BASE } from './api';
+
 // ═══════════════════════════════════════════════════
 // Código de campanha (ref) — atribuição por UTM
 // ═══════════════════════════════════════════════════
@@ -95,6 +97,7 @@ export function capturarClique() {
   } catch {
     // aba anônima/privacidade restrita: perde só a atribuição das rotas seguintes
   }
+  codigoCliqueAtual(); // já registra o código curto na API, antes do primeiro clique no WhatsApp
 }
 
 /** Clique desta sessão ({ valor, tipo }) ou null. A URL vem ANTES do sessionStorage (ver refAtual). */
@@ -108,4 +111,92 @@ export function cliqueAtual() {
   } catch {
     return null;
   }
+}
+
+// ═══════════════════════════════════════════════════
+// Código curto do clique — esconde o gclid da mensagem do WhatsApp
+// ═══════════════════════════════════════════════════
+//
+// O gclid tem ~100 caracteres e aparecia na caixa de mensagem do cliente. Agora o site gera
+// um código de 6 caracteres ("#K7Q2XA"), guarda { gclid, tipo, campanha } na API do bot
+// (POST /api/clique, ver routes/clique.js) e leva só o código na mensagem. O bot troca o código
+// pelos dados reais (marcarOrigem em services/redis.js). Alfabeto e tamanho têm de bater com
+// REGEX_CODIGO_CLIQUE em services/texto.js. Se o registro falhar, o link volta ao formato
+// antigo, com o gclid na mensagem: a atribuição nunca depende só deste caminho.
+
+const CHAVE_CODIGO = 'msi_codigo';
+const ALFABETO_CODIGO = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // 32 letras/números, sem 0 O 1 I L
+const REGEX_CODIGO = /^[A-HJ-NP-Z2-9]{6}$/;
+const TENTATIVAS_REGISTRO = 3;
+
+let registro = null; // { valor, codigo, falhou? } — memória cobre sessionStorage bloqueado
+
+function gerarCodigo() {
+  const bytes = new Uint8Array(6);
+  window.crypto.getRandomValues(bytes);
+  return Array.from(bytes, (b) => ALFABETO_CODIGO[b % 32]).join('');
+}
+
+function lerRegistro(valor) {
+  if (registro && registro.valor === valor) return registro;
+  try {
+    const salvo = JSON.parse(window.sessionStorage.getItem(CHAVE_CODIGO) || 'null');
+    if (salvo && salvo.valor === valor && REGEX_CODIGO.test(salvo.codigo)) {
+      registro = salvo;
+      return registro;
+    }
+  } catch {
+    // sessionStorage indisponível: segue só com a memória
+  }
+  return null;
+}
+
+function gravarRegistro() {
+  try {
+    window.sessionStorage.setItem(CHAVE_CODIGO, JSON.stringify(registro));
+  } catch {
+    // sem sessionStorage: o registro em memória basta para esta página
+  }
+}
+
+async function enviarRegistro(reg, clique) {
+  const corpo = { codigo: reg.codigo, valor: clique.valor, tipo: clique.tipo };
+  const ref = refAtual();
+  if (ref) corpo.ref = ref;
+  for (let i = 0; i < TENTATIVAS_REGISTRO; i++) {
+    try {
+      const resp = await fetch(`${API_BASE}/api/clique`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(corpo),
+        keepalive: true,
+      });
+      if (resp.ok) return;
+      if (resp.status === 400) break; // dado recusado: repetir não adianta
+    } catch {
+      // rede instável: tenta de novo
+    }
+    if (i < TENTATIVAS_REGISTRO - 1) await new Promise((r) => setTimeout(r, 1000 * (i + 1)));
+  }
+  // Não registrou: os próximos links voltam ao gclid inteiro na mensagem.
+  reg.falhou = true;
+  gravarRegistro();
+}
+
+/**
+ * Código curto do clique desta sessão, ou null (sem clique de anúncio, ou registro que falhou).
+ * Cria e registra o código na primeira chamada: o href do WhatsApp é montado no render,
+ * antes de qualquer efeito rodar, então não dá para esperar `capturarClique()`.
+ */
+export function codigoCliqueAtual() {
+  if (typeof window === 'undefined' || !window.crypto?.getRandomValues) return null;
+  const clique = cliqueAtual();
+  if (!clique) return null;
+  const existente = lerRegistro(clique.valor);
+  if (existente) return existente.falhou ? null : existente.codigo;
+
+  registro = { valor: clique.valor, codigo: gerarCodigo() };
+  gravarRegistro();
+  enviarRegistro(registro, clique);
+  return registro.codigo;
 }
