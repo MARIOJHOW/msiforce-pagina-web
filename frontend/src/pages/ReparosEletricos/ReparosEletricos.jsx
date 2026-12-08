@@ -52,7 +52,7 @@ const DIFERENCIAIS = [
 const FAQ = [
   {
     p: 'Vocês atendem na minha região?',
-    r: 'Atendemos a Zona Leste de São Paulo (Itaquera, Tatuapé, Penha, Mooca, Carrão, Vila Matilde, Guaianases e regiões próximas) e Guarulhos. Se o seu bairro não está na lista, chame no WhatsApp e confirmamos.',
+    r: 'Atendemos a Zona Leste de São Paulo (Itaquera, Tatuapé, Penha, Mooca, Carrão, Vila Formosa, Vila Matilde, Guaianases e regiões próximas) e Guarulhos. Se o seu bairro não está na lista, chame no WhatsApp e confirmamos.',
   },
   {
     p: 'Tem eletricista 24 horas?',
@@ -264,8 +264,8 @@ export default function ReparosEletricos() {
         <div className="ifd-conteudo">
           <h2>Onde atendemos</h2>
           <p className="ifd-lead">
-            Zona Leste de São Paulo (Itaquera, Tatuapé, Penha, Mooca, Carrão, Vila Matilde,
-            Guaianases e regiões próximas) e Guarulhos. Se o seu bairro não está na lista,
+            Zona Leste de São Paulo (Itaquera, Tatuapé, Penha, Mooca, Carrão, Vila Formosa,
+            Vila Matilde, Guaianases e regiões próximas) e Guarulhos. Se o seu bairro não está na lista,
             chame no WhatsApp e confirmamos.
           </p>
           <figure className="rele-banner">

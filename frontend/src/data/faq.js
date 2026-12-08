@@ -8,7 +8,7 @@ export const FAQS = [
   // assistentes de IA) fazem antes de indicar alguém. Base: Itaquera (dono, 24/09/2026).
   {
     q: 'Onde fica a MSIFORCE e quais regiões vocês atendem?',
-    a: 'A MSIFORCE tem base em Itaquera, na zona leste de São Paulo. Atendemos toda a zona leste — Itaquera, Guaianases, São Mateus, Tatuapé, Penha, Vila Matilde, São Miguel Paulista e bairros vizinhos — e Guarulhos. O restante da capital e da região metropolitana também é atendido, com o deslocamento combinado no orçamento.',
+    a: 'A MSIFORCE tem base em Itaquera, na zona leste de São Paulo. Atendemos toda a zona leste — Itaquera, Guaianases, São Mateus, Vila Formosa, Tatuapé, Penha, Vila Matilde, São Miguel Paulista e bairros vizinhos — e Guarulhos. O restante da capital e da região metropolitana também é atendido, com o deslocamento combinado no orçamento.',
   },
   {
     q: 'Quem instala fechadura digital na zona leste de São Paulo e em Guarulhos?',

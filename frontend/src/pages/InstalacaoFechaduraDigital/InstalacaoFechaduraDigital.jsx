@@ -25,7 +25,7 @@ import './InstalacaoFechaduraDigital.css';
 // dá para aparecer e é onde está o cliente que dá para atender bem.
 const BAIRROS_ZL = [
   'Itaquera', 'Guaianases', 'Cidade Líder', 'José Bonifácio', 'Artur Alvim',
-  'São Mateus', 'Vila Carrão', 'Aricanduva', 'Tatuapé', 'Penha', 'Vila Matilde',
+  'São Mateus', 'Vila Formosa', 'Vila Carrão', 'Aricanduva', 'Tatuapé', 'Penha', 'Vila Matilde',
   'Ermelino Matarazzo', 'São Miguel Paulista', 'Itaim Paulista',
 ];
 const AREA_ATENDIDA = [
