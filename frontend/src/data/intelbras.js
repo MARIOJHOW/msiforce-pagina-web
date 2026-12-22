@@ -8,14 +8,17 @@
 // estoque e o valor do aparelho é combinado pelo WhatsApp.
 import { PRECO_MINIMO } from '../pages/CasaInteligente/dados';
 
-// Parou de vender um modelo? Apague a linha dele: a tabela sai daqui.
+// Lista informada pelo dono em 21/12/2026. Parou de vender um modelo? Apague a
+// linha dele: a tabela sai daqui. O * remete à nota do hub MCA, na página.
 export const MODELOS_INTELBRAS = [
-  { nome: 'FR 101 V', tipo: 'Sobrepor', abre: 'Senha', porta: '25 a 70 mm' },
-  { nome: 'FR 201 V', tipo: 'Sobrepor', abre: 'Senha e tag', porta: '25 a 70 mm' },
-  { nome: 'MFR 2020 V', tipo: 'Sobrepor', abre: 'Digital, senha, tag e app*', porta: '25 a 70 mm' },
-  { nome: 'MFR 3001 V', tipo: 'Embutir, sem maçaneta', abre: 'Digital, senha e app*', porta: '30 a 60 mm' },
-  { nome: 'MFR 7000 V', tipo: 'Embutir, com maçaneta', abre: 'Digital, senha, tag, chave e app*', porta: '30 a 60 mm' },
-  { nome: 'MFR 7001 V', tipo: 'Embutir, sem maçaneta', abre: 'Digital, senha, tag, chave e app*', porta: '30 a 60 mm' },
+  { nome: 'FD 2000 D', tipo: 'Sobrepor', abre: 'Senha e tag', porta: '25 a 70 mm' },
+  { nome: 'MFD 2020 D', tipo: 'Sobrepor', abre: 'Digital, senha, tag e app*', porta: '25 a 70 mm' },
+  { nome: 'FR 221 V', tipo: 'Embutir, sem maçaneta', abre: 'Digital, senha e chave', porta: '35 a 55 mm' },
+  { nome: 'MFD 3000 D', tipo: 'Embutir, com maçaneta', abre: 'Digital, senha e app*', porta: '30 a 60 mm' },
+  { nome: 'MFD 3001 D', tipo: 'Embutir, sem maçaneta', abre: 'Digital, senha e app*', porta: '30 a 60 mm' },
+  { nome: 'MFW 5000', tipo: 'Embutir, com maçaneta', abre: 'Digital, senha, tag, chave e app por Wi-Fi, sem hub', porta: '30 a 50 mm' },
+  { nome: 'MFD 7000 D', tipo: 'Embutir, com maçaneta', abre: 'Digital, senha, tag, chave e app*', porta: '30 a 60 mm' },
+  { nome: 'MFD 7001 D', tipo: 'Embutir, sem maçaneta', abre: 'Digital, senha, tag, chave e app*', porta: '30 a 60 mm' },
 ];
 
 export const ETAPAS_INTELBRAS = [
@@ -58,7 +61,7 @@ export const FAQ_INTELBRAS = [
   },
   {
     p: 'A fechadura Intelbras precisa de Wi-Fi?',
-    r: 'Para abrir com senha, digital ou tag, não. Para abrir pelo app à distância, os modelos inteligentes precisam do hub MCA e de internet no local.',
+    r: 'Para abrir com senha, digital ou tag, não. Para abrir pelo app à distância, é preciso internet no local: a MFW 5000 conecta direto no Wi-Fi e os outros modelos com app usam o hub MCA.',
   },
   {
     p: 'Qual é a garantia?',

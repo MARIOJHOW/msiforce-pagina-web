@@ -190,7 +190,7 @@ export default function FechaduraIntelbras() {
             </tbody>
           </table>
           <p className="ifd-nota">
-            *Para abrir pelo app é preciso o hub de automação Intelbras MCA, vendido à
+            *Para abrir pelo app, este modelo precisa do hub de automação Intelbras MCA, vendido à
             parte. Dados do fabricante. Consulte a disponibilidade e outros modelos.
           </p>
           <WhatsAppButton message={MSG_FECHADURA_INTELBRAS_PRECO} className="ifd-btn itb-btn-modelo">
