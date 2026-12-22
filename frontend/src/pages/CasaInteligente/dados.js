@@ -200,7 +200,7 @@ export const FAQ_INSTALACAO = [
   },
   {
     p: 'E se estragar a minha porta?',
-    r: 'A instalação tem garantia. Antes de furar qualquer coisa avaliamos a porta e, se não houver folga segura para embutir, recomendamos um modelo de sobrepor em vez de arriscar.',
+    r: 'A instalação tem 6 meses de garantia. Antes de furar qualquer coisa avaliamos a porta e, se não houver folga segura para embutir, recomendamos um modelo de sobrepor em vez de arriscar.',
   },
   {
     p: 'Moro de aluguel, posso instalar?',
