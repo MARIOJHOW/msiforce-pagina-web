@@ -39,6 +39,7 @@ const PAGINAS = [
   { rota: '/faq', ancoras: [] },
   { rota: '/instalacao-fechadura-digital', ancoras: [] },
   { rota: '/fechadura-airbnb', ancoras: [] },
+  { rota: '/fechaduras/intelbras', ancoras: [] },
   { rota: '/abertura-emergencial-fechadura-digital', ancoras: [] },
   { rota: '/reparos-eletricos', ancoras: [] },
   { rota: '/servicos/eletrica', ancoras: [] },

@@ -8,6 +8,7 @@ import {
   MSG_FECHADURA_INSTALACAO,
 } from '../../lib/gatilhos';
 import { FAQ_INSTALACAO, NOTA_LEGAL, PRECO_MINIMO } from '../CasaInteligente/dados';
+import { BAIRROS_ZL } from '../../data/bairros';
 import SeloGoogle from '../CasaInteligente/SeloGoogle';
 import ComparadorCarrossel from '../../components/ComparadorCarrossel';
 import BarraWhatsApp from '../../components/BarraWhatsApp';
@@ -23,11 +24,6 @@ import './InstalacaoFechaduraDigital.css';
 // Base em Itaquera; prioridade do dono (24/09/2026): zona leste e Guarulhos.
 // Brigar por "São Paulo" inteira nos deixou na posição 60-80; a região é onde
 // dá para aparecer e é onde está o cliente que dá para atender bem.
-const BAIRROS_ZL = [
-  'Itaquera', 'Guaianases', 'Cidade Líder', 'José Bonifácio', 'Artur Alvim',
-  'São Mateus', 'Vila Formosa', 'Vila Carrão', 'Aricanduva', 'Tatuapé', 'Penha', 'Vila Matilde',
-  'Ermelino Matarazzo', 'São Miguel Paulista', 'Itaim Paulista',
-];
 const AREA_ATENDIDA = [
   { '@type': 'AdministrativeArea', name: 'Zona Leste de São Paulo' },
   { '@type': 'City', name: 'Guarulhos' },
@@ -304,6 +300,8 @@ export default function InstalacaoFechaduraDigital() {
                 <Link to={p.to}>{p.nome}</Link>
               </span>
             ))}
+            {' · '}
+            <Link to="/fechaduras/intelbras">Fechadura digital Intelbras</Link>
             {' · '}
             <Link to="/quanto-custa-fechadura-digital">Quanto custa</Link>
           </p>
