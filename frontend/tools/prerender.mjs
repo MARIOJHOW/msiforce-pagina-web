@@ -52,6 +52,7 @@ const ROTAS = [
   '/fechadura-airbnb',
   '/fechaduras/intelbras',
   '/abertura-emergencial-fechadura-digital',
+  '/manutencao-fechadura-digital',
   '/reparos-eletricos',
   '/empresas',
   // Derivado de SERVICOS_DATA, nao escrito a mao: slug novo no data ja entra no

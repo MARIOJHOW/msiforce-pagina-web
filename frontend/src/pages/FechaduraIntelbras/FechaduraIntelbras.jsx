@@ -271,6 +271,8 @@ export default function FechaduraIntelbras() {
         <p className="ifd-portas">
           Veja também: <Link to="/instalacao-fechadura-digital">instalação de fechadura digital</Link>
           {' · '}
+          <Link to="/manutencao-fechadura-digital">conserto e manutenção</Link>
+          {' · '}
           <Link to="/abertura-emergencial-fechadura-digital">abertura emergencial</Link>
         </p>
         <p className="ifd-nota">Intelbras é marca registrada de sua titular.</p>

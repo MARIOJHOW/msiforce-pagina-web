@@ -99,6 +99,7 @@ const Footer = () => {
           <Link to="/casa-inteligente">Modelos de Fechadura Digital</Link>
           <Link to="/instalacao-fechadura-digital">Instalação de Fechadura Digital</Link>
           <Link to="/fechadura-airbnb">Fechadura Digital para Airbnb</Link>
+          <Link to="/manutencao-fechadura-digital">Conserto de Fechadura Digital</Link>
           <Link to="/abertura-emergencial-fechadura-digital">Abertura Emergencial</Link>
           <Link to="/reparos-eletricos">Eletricista Zona Leste</Link>
           <Link to="/blog">Blog</Link>

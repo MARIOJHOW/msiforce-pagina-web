@@ -1,0 +1,11 @@
+/* Página /manutencao-fechadura-digital: usa a base ifd-* e itb-*. Aqui só o que
+   as duas não têm. */
+
+.mnt-trancado {
+  margin: 18px 0 0;
+  color: var(--ifd-texto);
+}
+
+.mnt-testes strong {
+  color: #fff;
+}
