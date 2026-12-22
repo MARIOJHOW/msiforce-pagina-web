@@ -133,10 +133,12 @@ export const REGIOES_DATA = {
     },
     servicosTitulo: 'Serviços recentes em Guarulhos',
     servicos: [
+      { onde: 'Jardim Zaira', quando: 'Dezembro de 2026', texto: 'Instalação de uma fechadura Papaiz de embutir em porta com batente de ferro.' },
+      { onde: 'Vila Alzira', quando: 'Outubro de 2026', texto: 'Fechadura Intelbras MFD 3000 D, de embutir, fornecida, instalada e configurada.' },
       { onde: 'Jardim Flor da Montanha', quando: 'Novembro de 2026', texto: 'Configuração de uma fechadura Samsung que o cliente já tinha.' },
       { onde: 'Empresa em Guarulhos', quando: 'Dezembro de 2026', texto: 'Controle de acesso em porta de madeira, com terminal facial, fechadura eletroímã, cadastro dos usuários e treinamento.' },
     ],
-    bairros: ['Centro', 'Vila Galvão', 'Bonsucesso', 'Pimentas', 'Cumbica', 'Jardim Flor da Montanha'],
+    bairros: ['Centro', 'Vila Augusta', 'Jardim Flor da Montanha', 'Picanço', 'Vila Rosália', 'Vila Galvão', 'Bonsucesso', 'Pimentas', 'Cumbica'],
     faq: [
       { p: 'Vocês atendem todos os bairros de Guarulhos?', r: 'Sim. Saímos de Itaquera, na zona leste de São Paulo. Mande o bairro ou o CEP para combinarmos o dia e o horário.' },
       { p: 'O valor muda por ser em Guarulhos?', r: 'O que mais muda o valor é o tipo de porta e de fechadura. Você recebe o valor total pelo WhatsApp e só agenda se concordar.' },
