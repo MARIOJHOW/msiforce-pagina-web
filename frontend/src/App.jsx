@@ -20,6 +20,7 @@ import ServicoPage from './pages/Servicos/ServicoPage';
 import PortaPage from './pages/Portas/PortaPage';
 import CasaInteligente from './pages/CasaInteligente/CasaInteligente';
 import InstalacaoFechaduraDigital from './pages/InstalacaoFechaduraDigital/InstalacaoFechaduraDigital';
+import InstalacaoRegiao from './pages/InstalacaoRegiao/InstalacaoRegiao';
 import QuantoCustaFechadura from './pages/QuantoCustaFechadura/QuantoCustaFechadura';
 import FechaduraIntelbras from './pages/FechaduraIntelbras/FechaduraIntelbras';
 import FechaduraAirbnb from './pages/FechaduraAirbnb/FechaduraAirbnb';
@@ -63,6 +64,7 @@ function App() {
           <Route path="/blog" element={<Blog />} />
           <Route path="/faq" element={<Faq />} />
           <Route path="/instalacao-fechadura-digital" element={<InstalacaoFechaduraDigital />} />
+          <Route path="/instalacao-fechadura-digital/:slug" element={<InstalacaoRegiao />} />
           <Route path="/quanto-custa-fechadura-digital" element={<QuantoCustaFechadura />} />
           <Route path="/fechadura-airbnb" element={<FechaduraAirbnb />} />
           <Route path="/abertura-emergencial-fechadura-digital" element={<AberturaEmergencial />} />
