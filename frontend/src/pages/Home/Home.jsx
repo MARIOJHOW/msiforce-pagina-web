@@ -51,7 +51,7 @@ const PEDIDOS = [
 const PASSOS = [
   { n: '1', titulo: 'Você chama no WhatsApp', texto: 'Conte o que precisa e o seu bairro. Uma foto ajuda.' },
   { n: '2', titulo: 'O especialista responde', texto: 'Ele passa o valor e combina com você o melhor dia e horário.' },
-  { n: '3', titulo: 'A gente faz o serviço', texto: 'Técnico certificado, com 6 meses de garantia na mão de obra.' },
+  { n: '3', titulo: 'A gente faz o serviço', texto: 'Técnico certificado, com garantia na mão de obra: 6 meses em fechaduras e 90 dias nos outros serviços.' },
 ];
 
 const PERGUNTAS = [
@@ -69,7 +69,7 @@ const PERGUNTAS = [
   },
   {
     q: 'Tem garantia? Emitem nota fiscal?',
-    a: 'Sim aos dois. A mão de obra tem garantia de 6 meses e os equipamentos seguem a garantia de cada fabricante. Emitimos nota fiscal do serviço.',
+    a: 'Sim aos dois. A mão de obra tem garantia de 6 meses em fechaduras e de 90 dias nos outros serviços. Os equipamentos seguem a garantia de cada fabricante. Emitimos nota fiscal do serviço.',
   },
   {
     q: 'Onde vocês atendem?',
