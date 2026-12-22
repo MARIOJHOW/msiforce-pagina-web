@@ -44,7 +44,7 @@ const DIFERENCIAIS = [
   'Trabalho seguindo as normas NBR 5410 e NBR 17019',
   'Preço combinado antes do serviço, sem surpresa',
   'Atendimento residencial, comercial e condomínios',
-  'Garantia de 90 dias no serviço executado',
+  'Garantia de 6 meses no serviço executado',
 ];
 
 // 'Atendem no mesmo dia?' e 'Atendem condomínios e empresas?' vieram do dono. As demais são
@@ -76,7 +76,7 @@ const FAQ = [
   },
   {
     p: 'O serviço tem garantia?',
-    r: 'Sim. O serviço executado tem garantia de 90 dias. Os detalhes ficam combinados junto com o orçamento.',
+    r: 'Sim. O serviço executado tem garantia de 6 meses. Os detalhes ficam combinados junto com o orçamento.',
   },
 ];
 

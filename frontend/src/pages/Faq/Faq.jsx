@@ -42,7 +42,7 @@ export default function Faq() {
   useSEO({
     title: 'Perguntas frequentes',
     description:
-      'Quanto custa, atendimento 24 horas, garantia de 90 dias, nota fiscal e área atendida (zona leste de SP e Guarulhos). Dúvidas de moradores e de empresas sobre fechadura digital, elétrica, CFTV e redes.',    canonical: 'https://msiforce.com.br/faq',
+      'Quanto custa, atendimento 24 horas, garantia de 6 meses, nota fiscal e área atendida (zona leste de SP e Guarulhos). Dúvidas de moradores e de empresas sobre fechadura digital, elétrica, CFTV e redes.',    canonical: 'https://msiforce.com.br/faq',
   });
 
   useJsonLd([{ key: 'faq', schema: SCHEMA }]);

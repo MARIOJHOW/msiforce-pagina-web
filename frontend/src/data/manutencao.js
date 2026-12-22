@@ -84,6 +84,6 @@ export const FAQ_MANUTENCAO = [
   },
   {
     p: 'O serviço tem garantia?',
-    r: 'Sim. A mão de obra tem garantia de 90 dias. Peça ou equipamento novo segue a garantia do fabricante.',
+    r: 'Sim. A mão de obra tem garantia de 6 meses. Peça ou equipamento novo segue a garantia do fabricante.',
   },
 ];

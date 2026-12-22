@@ -103,7 +103,7 @@ export default function ManutencaoFechadura() {
 
             <div className="ifd-prova">
               <SeloGoogle compacto />
-              <p className="ifd-prova-garantia"><strong>90 dias de garantia</strong> na mão de obra</p>
+              <p className="ifd-prova-garantia"><strong>6 meses de garantia</strong> na mão de obra</p>
             </div>
             <p className="mnt-trancado">
               Está trancado para fora agora?{' '}
