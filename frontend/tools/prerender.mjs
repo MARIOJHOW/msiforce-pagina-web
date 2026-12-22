@@ -33,6 +33,7 @@ import { fileURLToPath } from 'node:url';
 import { SERVICOS_DATA } from '../src/data/servicos.js';
 import { ARTIGOS } from '../src/data/artigos.js';
 import { PORTAS_DATA } from '../src/data/portas.js';
+import { REGIOES, rotaRegiao } from '../src/data/regioes.js';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const DIST = join(ROOT, 'dist');
@@ -64,6 +65,8 @@ const ROTAS = [
   // Paginas por tipo de porta, derivadas de data/portas.js pelo mesmo motivo:
   // porta nova no data ja sai pre-renderizada (o sitemap.xml continua manual).
   ...Object.keys(PORTAS_DATA).map((slug) => `/fechaduras/${slug}`),
+  // Paginas de instalacao por regiao, derivadas de data/regioes.js.
+  ...REGIOES.map((r) => rotaRegiao(r.slug)),
   // Blog: o indice e um arquivo por artigo, tudo derivado de data/artigos.js.
   // Artigo novo entra la e ja sai pre-renderizado (falta so o sitemap.xml).
   '/blog',

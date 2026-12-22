@@ -1,0 +1,51 @@
+/* Páginas /instalacao-fechadura-digital/:slug: usam a base ifd-* e itb-*. Aqui só
+   o que as duas não têm. */
+
+.reg-urgencia {
+  margin: 18px 0 0;
+  color: var(--ifd-texto);
+}
+
+.reg-guia {
+  list-style: none;
+  padding: 0;
+  margin: 22px 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px 40px;
+}
+
+.reg-guia p,
+.reg-servicos p {
+  margin: 0;
+  color: var(--ifd-texto);
+  line-height: 1.6;
+}
+
+.reg-servicos {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 0;
+  max-width: 720px;
+}
+
+.reg-servicos li {
+  padding: 16px 0;
+  border-top: 1px solid var(--ifd-borda);
+}
+
+.reg-servicos .reg-quando {
+  color: var(--gray);
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+@media (max-width: 760px) {
+  .reg-guia {
+    grid-template-columns: 1fr;
+  }
+}
+
+.itb-page .ifd-faq + .ifd-chips {
+  margin-top: 28px;
+}

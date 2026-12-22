@@ -9,6 +9,7 @@ import {
 } from '../../lib/gatilhos';
 import { FAQ_INSTALACAO, NOTA_LEGAL, PRECO_MINIMO } from '../CasaInteligente/dados';
 import { BAIRROS_ZL } from '../../data/bairros';
+import { REGIOES, rotaRegiao } from '../../data/regioes';
 import SeloGoogle from '../CasaInteligente/SeloGoogle';
 import ComparadorCarrossel from '../../components/ComparadorCarrossel';
 import BarraWhatsApp from '../../components/BarraWhatsApp';
@@ -289,6 +290,15 @@ export default function InstalacaoFechaduraDigital() {
               <li key={b}>{b}</li>
             ))}
           </ul>
+          <p className="ifd-portas">
+            Veja a página da sua região:{' '}
+            {REGIOES.map((r, i) => (
+              <span key={r.slug}>
+                {i > 0 && ' · '}
+                <Link to={rotaRegiao(r.slug)}>{r.nome}</Link>
+              </span>
+            ))}
+          </p>
           {/* Saiu do meio da oferta (30/09/2026): era uma saida da pagina antes
               das razoes para confiar. Continua aqui porque a /porta-pivotante
               depende deste link interno. */}
