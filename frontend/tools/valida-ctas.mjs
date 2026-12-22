@@ -41,6 +41,7 @@ const PAGINAS = [
   { rota: '/fechadura-airbnb', ancoras: [] },
   { rota: '/fechaduras/intelbras', ancoras: [] },
   { rota: '/abertura-emergencial-fechadura-digital', ancoras: [] },
+  { rota: '/manutencao-fechadura-digital', ancoras: [] },
   { rota: '/reparos-eletricos', ancoras: [] },
   { rota: '/servicos/eletrica', ancoras: [] },
   { rota: '/servicos/automacao', ancoras: [] },
@@ -50,7 +51,7 @@ const PAGINAS = [
 
 // Rotas cujos CTAs próprios são institucionais e não têm funil no bot: cair no
 // menu principal é o comportamento correto, então não contam como falha.
-const SEM_FUNIL_PROPRIO = new Set(['/', '/empresas', '/blog', '/faq', '/reparos-eletricos', '/servicos/eletrica', '/servicos/cftv', '/servicos/redes-ti']);
+const SEM_FUNIL_PROPRIO = new Set(['/', '/empresas', '/blog', '/faq', '/manutencao-fechadura-digital', '/reparos-eletricos', '/servicos/eletrica', '/servicos/cftv', '/servicos/redes-ti']);
 const NUMERO_ESPERADO = '5511910773865';
 
 const browser = await chromium.launch();

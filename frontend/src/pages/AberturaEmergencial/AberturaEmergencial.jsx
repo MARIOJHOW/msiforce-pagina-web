@@ -234,7 +234,8 @@ export default function AberturaEmergencial() {
         <p className="abem-depois">
           Depois de resolver, veja a{' '}
           <Link to="/instalacao-fechadura-digital">instalação de fechadura digital</Link>{' '}
-          para nunca mais ficar na mão.
+          para nunca mais ficar na mão. A fechadura abre, mas está falhando? Veja o{' '}
+          <Link to="/manutencao-fechadura-digital">conserto de fechadura digital</Link>.
         </p>
       </section>
 

@@ -15,11 +15,17 @@ export const MSG_FECHADURA_COMBO = 'Olá! Vim pela página da Fechadura Digital.
 export const MSG_FECHADURA_INTELBRAS = `${MSG_FECHADURA_COMBO} Tenho interesse em fechadura Intelbras.`;
 export const MSG_FECHADURA_INTELBRAS_PRECO = `${MSG_FECHADURA_COMBO} Quero saber o preço de um modelo Intelbras.`;
 
+// Página /manutencao-fechadura-digital. O bot ainda não tem funil de manutenção: esta frase
+// cai no menu principal, de propósito. Não use a frase da "página da Fechadura Digital", que
+// abriria o funil de venda, nem a palavra "instalação", que abriria o de instalação.
+export const MSG_FECHADURA_MANUTENCAO = 'Olá, vim pelo site da MSIFORCE e preciso de manutenção na minha fechadura digital.';
+
 // Cabeçalho e rodapé aparecem em todas as páginas. Nas de fechadura, mandam a frase do
 // funil da fechadura; nas demais, a frase geral (que cai no menu do bot).
 export const MSG_GERAL = 'Olá, vim pelo site da MSIFORCE e gostaria de solicitar uma consultoria.';
 export const msgGeralDaRota = (pathname = '') => {
   if (pathname === '/fechaduras/intelbras') return MSG_FECHADURA_INTELBRAS;
+  if (pathname === '/manutencao-fechadura-digital') return MSG_FECHADURA_MANUTENCAO;
   return /^\/(instalacao-fechadura-digital|fechaduras\/)/.test(pathname) ? MSG_FECHADURA_COMBO : MSG_GERAL;
 };
 

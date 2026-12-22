@@ -24,6 +24,7 @@ import QuantoCustaFechadura from './pages/QuantoCustaFechadura/QuantoCustaFechad
 import FechaduraIntelbras from './pages/FechaduraIntelbras/FechaduraIntelbras';
 import FechaduraAirbnb from './pages/FechaduraAirbnb/FechaduraAirbnb';
 import AberturaEmergencial from './pages/AberturaEmergencial/AberturaEmergencial';
+import ManutencaoFechadura from './pages/ManutencaoFechadura/ManutencaoFechadura';
 import ReparosEletricos from './pages/ReparosEletricos/ReparosEletricos';
 import CRM from './pages/Admin/CRM/CRM';
 
@@ -65,6 +66,7 @@ function App() {
           <Route path="/quanto-custa-fechadura-digital" element={<QuantoCustaFechadura />} />
           <Route path="/fechadura-airbnb" element={<FechaduraAirbnb />} />
           <Route path="/abertura-emergencial-fechadura-digital" element={<AberturaEmergencial />} />
+          <Route path="/manutencao-fechadura-digital" element={<ManutencaoFechadura />} />
           <Route path="/reparos-eletricos" element={<ReparosEletricos />} />
           <Route path="/blog/:id" element={<BlogPost />} />
           <Route path="/servicos/:slug" element={<ServicoPage />} />

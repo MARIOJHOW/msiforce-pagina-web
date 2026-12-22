@@ -304,6 +304,8 @@ export default function InstalacaoFechaduraDigital() {
             <Link to="/fechaduras/intelbras">Fechadura digital Intelbras</Link>
             {' · '}
             <Link to="/quanto-custa-fechadura-digital">Quanto custa</Link>
+            {' · '}
+            <Link to="/manutencao-fechadura-digital">Conserto e manutenção</Link>
           </p>
         </div>
       </section>
