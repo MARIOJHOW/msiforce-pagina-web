@@ -50,6 +50,7 @@ const ROTAS = [
   '/instalacao-fechadura-digital',
   '/quanto-custa-fechadura-digital',
   '/fechadura-airbnb',
+  '/fechaduras/intelbras',
   '/abertura-emergencial-fechadura-digital',
   '/reparos-eletricos',
   '/empresas',

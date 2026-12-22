@@ -21,6 +21,7 @@ import PortaPage from './pages/Portas/PortaPage';
 import CasaInteligente from './pages/CasaInteligente/CasaInteligente';
 import InstalacaoFechaduraDigital from './pages/InstalacaoFechaduraDigital/InstalacaoFechaduraDigital';
 import QuantoCustaFechadura from './pages/QuantoCustaFechadura/QuantoCustaFechadura';
+import FechaduraIntelbras from './pages/FechaduraIntelbras/FechaduraIntelbras';
 import FechaduraAirbnb from './pages/FechaduraAirbnb/FechaduraAirbnb';
 import AberturaEmergencial from './pages/AberturaEmergencial/AberturaEmergencial';
 import ReparosEletricos from './pages/ReparosEletricos/ReparosEletricos';
@@ -70,6 +71,7 @@ function App() {
           {/* Paginas por tipo de porta (18/09/2026): buscas em que o cliente
               descreve a porta dele. Rota nova SO existe em producao depois de
               entrar no ROTAS do prerender.mjs. */}
+          <Route path="/fechaduras/intelbras" element={<FechaduraIntelbras />} />
           <Route path="/fechaduras/:slug" element={<PortaPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>

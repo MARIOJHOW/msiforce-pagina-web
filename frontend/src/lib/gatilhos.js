@@ -10,11 +10,18 @@
 
 export const MSG_FECHADURA_COMBO = 'Olá! Vim pela página da Fechadura Digital. Quero mais informações!';
 
+// Página /fechaduras/intelbras. A frase do gatilho vai inteira na frente (o bot casa por
+// `includes`); a marca viaja no fim, para o atendente saber de qual página o cliente veio.
+export const MSG_FECHADURA_INTELBRAS = `${MSG_FECHADURA_COMBO} Tenho interesse em fechadura Intelbras.`;
+export const MSG_FECHADURA_INTELBRAS_PRECO = `${MSG_FECHADURA_COMBO} Quero saber o preço de um modelo Intelbras.`;
+
 // Cabeçalho e rodapé aparecem em todas as páginas. Nas de fechadura, mandam a frase do
 // funil da fechadura; nas demais, a frase geral (que cai no menu do bot).
 export const MSG_GERAL = 'Olá, vim pelo site da MSIFORCE e gostaria de solicitar uma consultoria.';
-export const msgGeralDaRota = (pathname = '') =>
-  /^\/(instalacao-fechadura-digital|fechaduras\/)/.test(pathname) ? MSG_FECHADURA_COMBO : MSG_GERAL;
+export const msgGeralDaRota = (pathname = '') => {
+  if (pathname === '/fechaduras/intelbras') return MSG_FECHADURA_INTELBRAS;
+  return /^\/(instalacao-fechadura-digital|fechaduras\/)/.test(pathname) ? MSG_FECHADURA_COMBO : MSG_GERAL;
+};
 
 export const MSG_FECHADURA_INSTALACAO =
   'Olá! Eu já tenho uma fechadura digital e gostaria de contratar APENAS o serviço de instalação profissional da MsiForce.';

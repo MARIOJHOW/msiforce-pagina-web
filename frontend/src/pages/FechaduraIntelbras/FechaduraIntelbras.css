@@ -1,0 +1,200 @@
+/* Página /fechaduras/intelbras: pega a base ifd-* da página de instalação e
+   acrescenta só o que ela não tem (tipos, tabela de modelos e etapas com foto).
+   Tudo escopado em .itb-page. */
+
+.itb-page .ifd-hero-figura {
+  width: min(100%, 440px);
+}
+
+.itb-page a:not([class]) {
+  color: var(--brand);
+}
+
+.itb-representante {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+  font-size: 0.95rem;
+  color: var(--ifd-texto);
+}
+
+.itb-representante img {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+}
+
+.itb-page h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.15rem;
+  color: #fff;
+  margin: 0 0 6px;
+}
+
+.itb-tipos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  margin-top: 22px;
+}
+
+.itb-tipos img,
+.itb-etapas img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+
+.itb-tipos img {
+  aspect-ratio: 4 / 3;
+}
+
+.itb-tipos p,
+.itb-etapas p,
+.itb-lista {
+  margin: 0;
+  color: var(--ifd-texto);
+  line-height: 1.6;
+}
+
+.itb-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 18px;
+}
+
+.itb-tabela th,
+.itb-tabela td {
+  text-align: left;
+  vertical-align: top;
+  padding: 14px 16px 14px 0;
+  border-bottom: 1px solid var(--ifd-borda);
+  color: var(--ifd-texto);
+}
+
+.itb-tabela thead th {
+  font-size: 0.88rem;
+  color: var(--gray);
+  border-bottom-color: var(--brand);
+}
+
+.itb-tabela tbody th {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.08rem;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.itb-btn-modelo {
+  margin-top: 20px;
+}
+
+.itb-lista {
+  padding-left: 20px;
+  margin: 14px 0 16px;
+  max-width: 720px;
+}
+
+.itb-lista li {
+  margin-bottom: 8px;
+}
+
+.itb-lista li::marker {
+  color: var(--brand);
+}
+
+.itb-etapas {
+  list-style: none;
+  padding: 0;
+  margin: 22px 0 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.itb-etapas img {
+  aspect-ratio: 1;
+}
+
+.itb-faq-item summary {
+  list-style: none;
+}
+
+.itb-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.itb-faq-item summary::after {
+  content: '+';
+  color: var(--brand);
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.itb-faq-item[open] summary::after {
+  content: '−';
+}
+
+@media (max-width: 760px) {
+  /* A base usa a foto da página de instalação como fundo do topo. Aqui a foto é
+     a da Intelbras, inteira, abaixo do botão. */
+  .itb-page .ifd-hero {
+    background: none;
+  }
+
+  .itb-page .ifd-hero-figura {
+    display: block;
+    width: 100%;
+    margin-top: 28px;
+  }
+
+  .itb-tipos {
+    grid-template-columns: 1fr;
+  }
+
+  .itb-etapas {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 16px;
+  }
+
+  /* Tabela vira uma ficha por modelo: quatro colunas não cabem no celular. */
+  .itb-tabela thead {
+    display: none;
+  }
+
+  .itb-tabela,
+  .itb-tabela tbody,
+  .itb-tabela tr,
+  .itb-tabela tbody th,
+  .itb-tabela td {
+    display: block;
+  }
+
+  .itb-tabela tr {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--ifd-borda);
+  }
+
+  .itb-tabela tbody th,
+  .itb-tabela td {
+    border: 0;
+    padding: 2px 0;
+  }
+
+  .itb-tabela td::before {
+    content: attr(data-rotulo) ': ';
+    color: var(--gray);
+  }
+
+  .itb-btn-modelo {
+    width: 100%;
+  }
+}
+
+.itb-page .ifd-fechamento .ifd-portas {
+  margin-top: 22px;
+}

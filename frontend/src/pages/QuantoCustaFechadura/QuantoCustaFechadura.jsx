@@ -150,6 +150,8 @@ export default function QuantoCustaFechadura() {
         </WhatsAppButton>
         <p className="ifd-portas">
           Veja também: <Link to="/instalacao-fechadura-digital">instalação de fechadura digital</Link>
+          {' · '}
+          <Link to="/fechaduras/intelbras">fechadura digital Intelbras</Link>
         </p>
       </section>
 
