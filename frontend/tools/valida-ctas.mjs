@@ -42,6 +42,8 @@ const PAGINAS = [
   { rota: '/instalacao-fechadura-digital/mooca', ancoras: [] },
   { rota: '/instalacao-fechadura-digital/penha', ancoras: [] },
   { rota: '/instalacao-fechadura-digital/guarulhos', ancoras: [] },
+  { rota: '/instalacao-fechadura-digital/vila-formosa-carrao', ancoras: [] },
+  { rota: '/instalacao-fechadura-digital/vila-prudente', ancoras: [] },
   { rota: '/fechadura-airbnb', ancoras: [] },
   { rota: '/fechaduras/intelbras', ancoras: [] },
   { rota: '/abertura-emergencial-fechadura-digital', ancoras: [] },

@@ -72,7 +72,7 @@ export default function InstalacaoRegiao() {
 }
 
 function PaginaRegiao({ regiao }) {
-  const titulo = `Instalação de Fechadura Digital ${regiao.local}`;
+  const titulo = regiao.titulo ?? `Instalação de Fechadura Digital ${regiao.local}`;
   const descricao = regiao.descricao(PRECO_MINIMO);
   const url = `${BASE}${rotaRegiao(regiao.slug)}`;
   const mensagem = msgDaRegiao(regiao.slug);
@@ -86,7 +86,7 @@ function PaginaRegiao({ regiao }) {
       <section className="ifd-hero">
         <div className="ifd-hero-grid">
           <div>
-            <p className="ifd-eyebrow">{regiao.nome}</p>
+            <p className="ifd-eyebrow">{regiao.chapeu ?? regiao.nome}</p>
             <h1 className="ifd-titulo">
               Instalação de fechadura digital <span>{regiao.local}</span>
             </h1>
@@ -177,7 +177,7 @@ function PaginaRegiao({ regiao }) {
 
       <section className="ifd-secao">
         <div className="ifd-conteudo">
-          <h2>Dúvidas de quem está {regiao.local}</h2>
+          <h2>Dúvidas de quem está {regiao.localPessoa ?? regiao.local}</h2>
           <div className="ifd-faq">
             {regiao.faq.map((item, i) => (
               <details className="ifd-faq-item itb-faq-item" key={item.p} open={i === 0}>
